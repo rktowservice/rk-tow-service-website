@@ -6,6 +6,23 @@
   <meta name="description" content="RK Tow Service provides 24/7 towing and roadside assistance in Bengaluru. Call us anytime for help.">
   <title>RK Tow Service | 24/7 Towing in Bengaluru</title>
   <link rel="stylesheet" href="style.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TDZSKH4M"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    // Google Ads conversion: count taps on call and WhatsApp buttons
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest && e.target.closest('a[href^="tel:"], a[href*="wa.me"], a[href*="api.whatsapp.com"]');
+      if (!link) return;
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18661271379/j5N3CIuhkNkdENPOscJF',
+        'value': 1.0,
+        'currency': 'INR'
+      });
+    });
+  </script>
 </head>
 <body>
   <header class="site-header">
